@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SMOOTH GAMER</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #0a0a0a;
+      color: white;
+    }
+
+    header {
+      background: linear-gradient(90deg, #ff0000, #6600ff);
+      padding: 20px;
+      text-align: center;
+      font-size: 32px;
+      font-weight: bold;
+      letter-spacing: 3px;
+      box-shadow: 0 0 20px rgba(255,255,255,0.2);
+    }
+
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      background: #111;
+      padding: 15px;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      padding: 10px 20px;
+      border: 1px solid #ff0000;
+      border-radius: 8px;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      background: #ff0000;
+      transform: scale(1.05);
+    }
+
+    .hero {
+      height: 80vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      background: url('https://images.unsplash.com/photo-1542751371-adc38448a05e?q=80&w=1200') center/cover no-repeat;
+      position: relative;
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: rgba(0,0,0,0.7);
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+    }
+
+    .hero h1 {
+      font-size: 55px;
+      color: #ff0000;
+      text-shadow: 0 0 20px #ff0000;
+    }
+
+    .hero p {
+      margin-top: 15px;
+      font-size: 20px;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 25px;
+      padding: 14px 30px;
+      background: linear-gradient(90deg, #ff0000, #6600ff);
+      color: white;
+      text-decoration: none;
+      border-radius: 10px;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      transform: scale(1.1);
+    }
+
+    section {
+      padding: 60px 20px;
+    }
+
+    .section-title {
+      text-align: center;
+      font-size: 36px;
+      margin-bottom: 40px;
+      color: #ff0000;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: #111;
+      border-radius: 15px;
+      overflow: hidden;
+      box-shadow: 0 0 15px rgba(255,0,0,0.3);
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-10px);
+    }
+
+    .card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+
+    .card-content {
+      padding: 20px;
+    }
+
+    .card-content h3 {
+      margin-bottom: 10px;
+      color: #00ccff;
+    }
+
+    .youtube {
+      text-align: center;
+    }
+
+    iframe {
+      width: 90%;
+      max-width: 900px;
+      height: 500px;
+      border-radius: 20px;
+      border: none;
+    }
+
+    footer {
+      background: #111;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+      border-top: 2px solid #ff0000;
+    }
+
+    @media(max-width: 768px) {
+      .hero h1 {
+        font-size: 38px;
+      }
+
+      iframe {
+        height: 250px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    SMOOTH GAMER
+  </header>
+
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#videos">Videos</a>
+    <a href="#tournaments">Tournaments</a>
+    <a href="#about">About</a>
+  </nav>
+
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <h1>FREE FIRE GAMING</h1>
+      <p>Welcome to SMOOTH GAMER Official Website</p>
+      <a class="btn" href="https://youtube.com" target="_blank">Subscribe Now</a>
+    </div>
+  </section>
+
+  <section id="videos">
+    <h2 class="section-title">Latest Gaming Videos</h2>
+    <div class="youtube">
+      <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" allowfullscreen></iframe>
+    </div>
+  </section>
+
+  <section id="tournaments">
+    <h2 class="section-title">Upcoming Tournaments</h2>
+    <div class="cards">
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?q=80&w=1200" alt="Tournament">
+        <div class="card-content">
+          <h3>Free Fire Battle</h3>
+          <p>Join custom room tournaments and win exciting rewards.</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1493711662062-fa541adb3fc8?q=80&w=1200" alt="Gameplay">
+        <div class="card-content">
+          <h3>Rank Push Event</h3>
+          <p>Play with top players and push your rank faster.</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1545239351-1141bd82e8a6?q=80&w=1200" alt="Esports">
+        <div class="card-content">
+          <h3>Esports Challenge</h3>
+          <p>Compete in esports matches and become a champion.</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <section id="about">
+    <h2 class="section-title">About SMOOTH GAMER</h2>
+    <p style="text-align:center; max-width:800px; margin:auto; font-size:18px; line-height:1.8;">
+      SMOOTH GAMER is a Free Fire gaming community where you can watch gameplay videos,
+      join tournaments, and enjoy amazing gaming content every day.
+    </p>
+  </section>
+
+  <footer>
+    © 2026 SMOOTH GAMER | All Rights Reserved
+  </footer>
+
+</body>
+</html>
